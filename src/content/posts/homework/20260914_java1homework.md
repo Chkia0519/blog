@@ -21,15 +21,58 @@ featured: false
 
 #### 1. 請繪出 Java 應用程式開發的流程圖，內容至少包含「撰寫程式」、「編譯程式」及「執行程式」三個步驟，並標示發生「編譯錯誤」或「執行錯誤」時的處理方式，以及各步驟所使用的軟體。請附上自己使用Eclipse 操作 Java 程式的畫面截圖。 (20%)
 
+- 建立一個專案 - homework1
+<img src="/blog/images/create1.png" width="100%">
 
+- 建立一個 Class (類別) - HelloJava.java
+<img src="/blog/images/create2.png" width="100%">
 
+- Eclipse 自動建立程式的基本範本
+<img src="/blog/images/create3.png" width="100%">
+
+- 更改程式碼，且進行編譯和執行，Console 輸出：這是我的第一個 Java 程式
+<img src="/blog/images/create4.png" width="100%">
+
+- 流程圖
+<img src="/blog/images/create5.png" width="100%">
 
 ---
 
 #### 2. 接上題，請說明如何在 Eclipse 中建立、編譯及執行一個 Java 程式。請自行建立一個簡單的 Java 程式，輸出自己的「姓名」及「學號末三碼」，並附上程式碼及 Eclipse 執行結果截圖。 (20%)
 
+流程的截圖都在上題中了
 
+先開啟 Eclipse，選擇 File > New > Java Project，建立一個名為 homework1 的專案
 
+接著在 src 上按右鍵，選擇 New > Class，建立 HelloJava 類別(Class)，並勾選自動產生 main 方法 ( public static void main (String[] args) )
+
+在 main 方法中，使用兩行 System.out.println()，分別輸出自己的姓名及學號末三碼
+
+確認 Project > Build Automatically 已勾選，按 Ctrl + S 儲存後，Eclipse 會自動編譯程式
+
+如果有編譯錯誤，就要依照提示進行修改
+
+最後在程式碼空白處按右鍵，選擇 Run As > Java Application，即可在 Console 內查看執行結果
+
+程式碼
+```Java
+
+package homework1;
+
+public class HelloJava {
+
+	public static void main(String[] args) {
+		System.out.println("張欣容");
+		System.out.println("969");
+
+	}
+
+}
+
+```
+
+執行結果
+<img src="/blog/images/nn.png" width="100%">
 
 ---
 
