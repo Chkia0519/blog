@@ -85,3 +85,34 @@ public class HelloJava {
 ---
 
 #### 4. 請撰寫一個 Java 應用程式，自行設定兩個數字，並分別計算及顯示這兩個數字的加、減、乘、除結果。請繳交程式碼及執行結果截圖。完成後，請將程式中的兩個數字更換為其他數值，再執行一次，並附上修改後的執行結果。 (30%)
+
+程式碼
+```Java
+
+package homework1;
+
+public class Calculate {
+
+	public static void main(String[] args) {
+		
+        double a = 10; // 第一個數字
+        double b = 2;  // 第二個數字
+
+        System.out.println("第一個數字：" + a);
+        System.out.println("第二個數字：" + b);
+
+        System.out.println("加法：" + (a + b));
+        System.out.println("減法：" + (a - b));
+        System.out.println("乘法：" + (a * b));
+        System.out.println("除法：" + (a / b));
+	}
+
+}
+
+```
+
+第一次執行結果
+<img src="/blog/images/calculate1.png" width="100%">
+
+第二次執行結果
+<img src="/blog/images/calculate2.png" width="100%">
